@@ -1,0 +1,779 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+  <style>
+    .team_section {
+        padding: 50px 0;
+        text-align: center;
+    }
+
+    .box {
+        position: relative;
+        overflow: hidden;
+        transition: transform 0.3s ease-in-out;
+    }
+
+    /* Media query pour les écrans de taille petite à moyenne */
+@media (max-width: 768px) {
+  .navbar-nav {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .header_top .container-fluid {
+    padding: 0 10px;
+  }
+
+  .contact_nav {
+    text-align: center;
+    margin-bottom: 15px;
+  }
+
+  .social_box {
+    text-align: center;
+    margin-top: 10px;
+  }
+
+  .hero_bg_box img {
+    width: 100%;
+    height: auto;
+  }
+
+  table {
+    font-size: 14px;
+  }
+
+  h2 {
+    font-size: 24px;
+  }
+}
+
+/* Media query pour les très petits écrans, comme les téléphones */
+@media (max-width: 480px) {
+  .navbar-brand {
+    font-size: 20px;
+  }
+
+  .navbar-toggler {
+    margin-right: 10px;
+  }
+
+  table {
+    font-size: 12px;
+  }
+
+  th, td {
+    padding: 10px;
+  }
+
+  .hero_bg_box img {
+    height: 200px;
+  }
+}
+
+
+    .box:hover {
+        transform: scale(1.05);
+    }
+
+    .img-box img {
+        width: 100%;
+        height: 200px; /* Taille uniforme */
+        object-fit: cover; /* Ajuste l'image sans déformation */
+        border-radius: 10px;
+        cursor: pointer;
+        transition: transform 0.3s ease-in-out;
+    }
+
+    .img-box img:hover {
+        transform: scale(1.1);
+    }
+
+    /* Lightbox */
+    .modal-img {
+        width: 100%;
+        height: auto;
+        max-height: 80vh;
+        object-fit: contain;
+    }
+</style>
+  <!-- Basic -->
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <!-- Mobile Metas -->
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+  <!-- Site Metas -->
+  <meta name="keywords" content="" />
+  <meta name="description" content="" />
+  <meta name="author" content="" />
+  <link rel="shortcut icon" href="images/DD.png" type="image/x-icon">
+  <title>GAPE</title>
+
+  <!-- bootstrap core css -->
+  <link rel="stylesheet" type="text/css" href="css/bootstrap.css" />
+
+  <!-- fonts style -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <!--owl slider stylesheet -->
+  <link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css" />
+  <!-- nice select -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/jquery-nice-select/1.1.0/css/nice-select.min.css" integrity="sha256-mLBIhmBvigTFWPSCtvdu6a76T+3Xyt+K571hupeFLg4=" crossorigin="anonymous" />
+  <!-- font awesome style -->
+  <link href="css/font-awesome.min.css" rel="stylesheet" />
+  <!-- Animate.css -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+  <!-- AOS -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css"/>
+   
+  <!-- Custom styles for this template -->
+  <link href="css/style.css" rel="stylesheet" />
+  <!-- responsive style -->
+  <link href="css/responsive.css" rel="stylesheet" />
+</head>
+
+<body>
+  <div class="hero_area">
+    <div class="hero_bg_box">
+      <img src="images/dd.jpg" alt="">
+    </div>
+    <!-- header section strats -->
+    <header class="header_section">
+      <div class="header_top">
+        <div class="container-fluid header_top_container">
+
+          <div class="contact_nav">
+          
+            <a href="">
+              <i class="fa fa-phone" aria-hidden="true"></i>
+              <span>
+                Call : +242 05 536 91 88
+              </span>
+            </a>
+            <a href="">
+              <i class="fa fa-envelope" aria-hidden="true"></i>
+              <span>
+                r.bouka2113@gmail.com
+              </span>
+            </a>
+          </div>
+          <div class="social_box">
+            <a href="">
+                <i class="fa fa-facebook" aria-hidden="true"></i>
+            </a>
+            <a href="">
+                <i class="fa fa-twitter" aria-hidden="true"></i>
+            </a>
+            <a href="">
+                <i class="fa fa-linkedin" aria-hidden="true"></i>
+            </a>
+            <a href="">
+                <i class="fa fa-instagram" aria-hidden="true"></i>
+            </a>
+            <a href="https://wa.me/242055369188" target="_blank">
+                <i class="fa fa-whatsapp" aria-hidden="true"></i>
+            </a>
+        </div>
+        
+        </div>
+      </div>
+      <div class="header_bottom">
+        <div class="container-fluid">
+          <nav class="navbar navbar-expand-lg custom_nav-container ">
+            <a class="navbar-brand " href="index.html"> GAPE Adh <br>cabinet Appui - Conseil Specialisé du secteur agricol <br> agro-industriel et environnement </a>
+
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+              <span class=""> </span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+              <ul class="navbar-nav  ">
+                <li class="nav-item active">
+                  <a class="nav-link" href="index.html">Home <span class="sr-only">(current)</span></a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="A propos.html"> A propos</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="SERVICES.html">SERVICES</a>
+                </li>
+               
+                <li class="nav-item">
+                  <a class="nav-link" href="CONTACTEZ-NOUS.html">CONTACTEZ-NOUS</a>
+                </li>
+               
+                <form class="form-inline justify-content-center">
+                  <button class="btn  my-2 my-sm-0 nav_search-btn" type="submit">
+                    <i class="fa fa-search" aria-hidden="true"></i>
+                  </button>
+                </form>
+              </ul>
+            </div>
+          </nav>
+        </div>
+      </div>
+    </header>
+    <!-- end header section -->
+    <!-- slider section -->
+    <section class="slider_section ">
+      <div id="customCarousel1" class="carousel slide" data-ride="carousel">
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <div class="container ">
+              <div class="row">
+                <div class="col-lg-10 col-md-11 mx-auto">
+                  <div class="detail-box">
+                    <h1>
+                 <span class="animate__animated animate__fadeInDown">Cabinet Appui-Conseil spécialisé dans l’agrobusiness et l’environnement</span>
+                    </h1>
+                    <p>
+                 <span class="animate__animated animate__fadeInUp animate__delay-1s">Fiche synoptique de quelques missions réalisées sur des projets et programmes structurants</span>
+                    </p>
+                  
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+    </section>
+    <!-- end slider section -->
+  </div>
+
+
+  <!-- service section -->
+
+  <section class="service_section layout_padding">
+    <div class="container">
+      <div class="heading_container heading_center ">
+          <h2 class="animate__animated animate__fadeInLeft" data-aos="fade-right">
+            Profil du cabinet
+          </h2>
+        <p class="col-lg-8 px-0">
+          •	Date de création : Octobre 2004, <br>
+          •	Numéro d’Immatriculation : 098/05/MATD/DGAT/DER/SAG ;<br>
+          •	Numéro d’Identification Unique (NIU) : A2007110000008089 ;<br>
+          •	Adresse : 7, avenue des 3 martyrs, Plateaux des 15 ans (face Edmond Hotel) ;<br>
+          •	B.P. : 2541 Brazzaville République du Congo ;<br>
+          •	Tél. +242 06 445 72 55 /+242 05 536 91 88 /+242 06 661 48 83 <br>
+        •	Contacts Brazzaville :  <br>
+         -	M. Richard BOUKA, Manager Général <br>
+-	M. Yacoub TNDOKA. Directeur technique <br>
+•	E.mail : gapeadipe@gmail.com <br>
+•	Site Web : www.gape-a2e.org (en cours de reprise) <br>
+-	Référence bancaire : UBA agence City center <br>
+Compte N° : 30016 06901 901103100066 88 <br>
+•	Contact Dolisie : Christian PANDI, Agricongo Dolisie, Tél. 06 668 21 26 / 05 030 21 27 <br>
+•	Contact Pointe-Noire : Crépin FOUNA-TOUTOU, Agricongo Pointe-Noire. Tél : 06 863 07 97
+
+
+        </p>
+      </div>
+      <div class="service_container">
+          <div class="carousel-wrap" data-aos="zoom-in-up">
+            <div class="service_owl-carousel owl-carousel">
+            <div class="item">
+              <div class="box ">
+               
+                <div class="detail-box">
+                  <h5>
+                    Capital humain
+                  </h5>
+                  <p>
+                  - Groupe d’experts et de spécialistes des problématiques et stratégies de développement par l’économique. <br>
+                  - Interventions alignées sur les politiques nationales et les agendas internationaux. <br>
+                  - Des dispositions et compétences pratiques en ingénierie des filières de l’agropastoral, des procédés agroalimentaires et de l’agrobusiness, de la formation, de la microfinance inclusive et de la gestion axée sur le résultat. 
+
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="item">
+              <div class="box ">
+                
+                <div class="detail-box">
+                  <h5>
+                    Des compétences très diversifiées
+                  </h5>
+                  <p>
+                    Agroéconomistes, agro-alimentaires, nutritionnistes, agronomes, environnementalistes, géographes, génie civil, statisticiens, économistes, sociologues, financiers, juristes, …
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="item">
+              <div class="box ">
+                
+                <div class="detail-box">
+                  <h5>
+                    Centre d’intérêt et domaines d’interventions
+                  </h5>
+                  <p>
+                    Infrastructures agricoles et pastorales, pêche, pisciculture et aquaculture, génie industriel et alimentaire, génie civil, protection, conservation et valorisation des écosystèmes et l’environnement, renforcement des capacités, e les activités connexes inscrites dans les chaînes de valeur des filières productives et de commercialisation ainsi que les industries culturelles et créatives.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="item">
+              <div class="box ">
+                
+                <div class="detail-box">
+                  <h5>
+                    Capacités opérationnelles éprouvées
+                  </h5>
+                  <p>
+                   - Réalisation de diagnostic stratégique global <br>
+                   - identification et accompagnement des producteurs dans la fourniture des intrants et dans le suivi de leurs exploitations <br>
+                   - élaboration des situations de référence ou de base des projets <br>
+                   - modélisation ou dimensionnement économique et structuration des chaînes de valeurs issues des systèmes de production, de transformation agricole et alimentaires, de commercialisation et de logistique <br> 
+                   - rédaction des plans d’affaires ou business plan <br>
+                   - études de marchés <br>
+                   - études socio-économiques et environnementales <br>
+                   - évaluation des effets et impacts des projets et programmes <br>
+                   - appui à l’implantation ergonomique des projets, des systèmes et/ou du lay-out des unités de production, (x) renforcement des capacités productives et organisationnelles.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="item">
+              <div class="box ">
+                
+                <div class="detail-box">
+                  <h5>
+                    Divers partenariats
+                  </h5>
+                  <p>
+                    -	ACEE ; Association congolaise pour l’évaluation environnementale <br>
+                    -	Enviro-Consulting (regroupant des universitaires des sciences exactes et naturelles et économiques, du génie civil, management de l’environnement avec des partenariats intentionnels nationaux et internationaux) <br>
+                    -	LUZABU et ENIA 2.0. Numérique et intelligence artificielle <br> 
+                    -	MicroscIA. Éducation, culture et microscience <br>
+                    -	ANVRII. Agence nationale pour la valorisation des résultats de la recherche et de l’innovation <br>
+                    -	IRA. Institut national de recherche agronomique <br>
+                    -	IGN. Institut géographique national. (Cartographie et géomatique) <br>
+                    -	CNOP. Concertation nationale des organisation paysannes <br>
+                    -	etc
+                    
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="item">
+              <div class="box ">
+                
+                <div class="detail-box">
+                  <h5>
+                    Cibles
+                  </h5>
+                  <p>
+                    Opérateurs publics et privés sur des activités sous financement public, privé ou des bailleurs bi ou multilatéraux, dans la création et /ou le renforcement des capacités et la mise à niveau des MPME et PMI agropastorales et alimentaires, des producteurs et leur organisation.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="btn-box">
+          <a href="#" class="btn btn-success animate__animated animate__pulse animate__infinite" data-aos="zoom-in-up" style="animation-delay:1s;">Découvrir plus</a>
+      </div>
+    </div>
+  </section>
+
+  
+  <section class="team_section layout_padding">
+    <div class="container">
+      <div class="heading_container heading_center">
+          <h2 class="animate__animated animate__fadeInLeft" data-aos="fade-right">
+            Fiche synoptique de quelques missions réalisées sur des projets et programmes structurants
+          </h2>
+     
+      </div>
+      <div class="row">
+          <div class="col-md-4 col-sm-6 mx-auto" data-aos="zoom-in">
+            <div class="box animate__animated animate__zoomIn">
+              <div class="img-box">
+                <img src="images/Image2.jpg" alt="">
+              </div>
+            </div>
+          </div>
+        <div class="col-md-4 col-sm-6 mx-auto">
+            <div class="box animate__animated animate__zoomIn" data-aos="zoom-in">
+              <div class="img-box">
+                <img src="images/Image3.jpg" alt="">
+              </div>
+            </div>
+          </div>
+        <div class="col-md-4 col-sm-6 mx-auto">
+            <div class="box animate__animated animate__zoomIn" data-aos="zoom-in">
+              <div class="img-box">
+                <img src="images/Image4.jpg" alt="">
+              </div>
+            </div>
+          </div>
+        <div class="col-md-4 col-sm-6 mx-auto">
+            <div class="box animate__animated animate__zoomIn" data-aos="zoom-in">
+              <div class="img-box">
+                <img src="images/Image5.jpg" alt="">
+              </div>
+            </div>
+          </div>
+        <div class="col-md-4 col-sm-6 mx-auto">
+            <div class="box animate__animated animate__zoomIn" data-aos="zoom-in">
+              <div class="img-box">
+                <img src="images/Image6.jpg" alt="">
+              </div>
+            </div>
+          </div>
+        <div class="col-md-4 col-sm-6 mx-auto">
+            <div class="box animate__animated animate__zoomIn" data-aos="zoom-in">
+              <div class="img-box">
+                <img src="images/Image7.png" alt="">
+              </div>
+            </div>
+          </div>
+        <div class="col-md-4 col-sm-9 mx-auto">
+            <div class="box animate__animated animate__zoomIn" data-aos="zoom-in">
+              <div class="img-box">
+                <img src="images/Image8.jpg" alt="">
+              </div>
+            </div>
+          </div>
+        <div class="col-md-4 col-sm-9 mx-auto">
+            <div class="box animate__animated animate__zoomIn" data-aos="zoom-in">
+              <div class="img-box">
+                <img src="images/Image9.png" alt="">
+              </div>
+            </div>
+          </div>
+        <div class="col-md-4 col-sm-6 mx-auto">
+            <div class="box animate__animated animate__zoomIn" data-aos="zoom-in">
+              <div class="img-box">
+                <img src="images/Image10.png" alt="">
+              </div>
+            </div>
+          </div>
+        <div class="col-md-4 col-sm-6 mx-auto">
+            <div class="box animate__animated animate__zoomIn" data-aos="zoom-in">
+              <div class="img-box">
+                <img src="images/Image11.png" alt="">
+              </div>
+            </div>
+          </div>
+        <div class="col-md-4 col-sm-6 mx-auto">
+            <div class="box animate__animated animate__zoomIn" data-aos="zoom-in">
+              <div class="img-box">
+                <img src="images/Image12.png" alt="">
+              </div>
+            </div>
+          </div>
+        <div class="col-md-4 col-sm-6 mx-auto">
+            <div class="box animate__animated animate__zoomIn" data-aos="zoom-in">
+              <div class="img-box">
+                <img src="images/Image13.png" alt="">
+              </div>
+            </div>
+          </div>
+        <div class="col-md-4 col-sm-6 mx-auto">
+            <div class="box animate__animated animate__zoomIn" data-aos="zoom-in">
+              <div class="img-box">
+                <img src="images/Image14.jpg" alt="">
+              </div>
+            </div>
+          </div>
+        <div class="col-md-4 col-sm-6 mx-auto">
+            <div class="box animate__animated animate__zoomIn" data-aos="zoom-in">
+              <div class="img-box">
+                <img src="images/Image15.png" alt="">
+              </div>
+            </div>
+          </div>
+        <div class="col-md-4 col-sm-6 mx-auto">
+            <div class="box animate__animated animate__zoomIn" data-aos="zoom-in">
+              <div class="img-box">
+                <img src="images/Image16.png" alt="">
+              </div>
+            </div>
+          </div>
+        <div class="col-md-4 col-sm-6 mx-auto">
+            <div class="box animate__animated animate__zoomIn" data-aos="zoom-in">
+              <div class="img-box">
+                <img src="images/Image17.png" alt="">
+              </div>
+            </div>
+          </div>
+        <div class="col-md-4 col-sm-6 mx-auto">
+            <div class="box animate__animated animate__zoomIn" data-aos="zoom-in">
+              <div class="img-box">
+                <img src="images/Image18.png" alt="">
+              </div>
+            </div>
+          </div>
+ 
+        <div class="col-md-4 col-sm-6 mx-auto">
+            <div class="box animate__animated animate__zoomIn" data-aos="zoom-in">
+              <div class="img-box">
+                <img src="images/Image21.png" alt="">
+              </div>
+            </div>
+          </div>
+        <div class="col-md-4 col-sm-6 mx-auto">
+            <div class="box animate__animated animate__zoomIn" data-aos="zoom-in">
+              <div class="img-box">
+                <img src="images/Image22.png" alt="">
+              </div>
+            </div>
+          </div>
+        <div class="col-md-4 col-sm-6 mx-auto">
+            <div class="box animate__animated animate__zoomIn" data-aos="zoom-in">
+              <div class="img-box">
+                <img src="images/Image23.png" alt="">
+              </div>
+            </div>
+          </div>
+        <div class="col-md-4 col-sm-6 mx-auto">
+            <div class="box animate__animated animate__zoomIn" data-aos="zoom-in">
+              <div class="img-box">
+                <img src="images/Image24.png" alt="">
+              </div>
+            </div>
+          </div>
+        <div class="col-md-4 col-sm-6 mx-auto">
+            <div class="box animate__animated animate__zoomIn" data-aos="zoom-in">
+              <div class="img-box">
+                <img src="images/Image25.png" alt="">
+              </div>
+            </div>
+          </div>
+        
+        
+      </div>
+    </div>
+  </section>
+
+  
+  <section class="contact_section ">
+     <div class="container-fluid" data-aos="fade-up">
+
+      <div class="row">
+        <div class="col-md-6 px-0">
+        
+        </div>
+        <div class="col-md-5 mx-auto">
+          <div class="form_container">
+            <div class="heading_container heading_center">
+              <h2>CONTACTEZ-NOUS   </h2>
+            </div>
+            <form action="">
+              <div class="form-row">
+                <div class="form-group col">
+                  <input type="text" class="form-control" placeholder="Votre nom" />
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-group col-lg-12">
+                  <input type="text" class="form-control" placeholder="Votre numero de telephone" />
+                </div>
+                
+              </div>
+              <div class="form-row">
+                <div class="form-group col">
+                  <input type="email" class="form-control" placeholder="Email" />
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-group col">
+                  <input type="text" class="message-box form-control" placeholder="Message" />
+                </div>
+              </div>
+              <div class="btn_box">
+                          <button class="btn btn-primary animate__animated animate__heartBeat animate__delay-2s" type="submit">
+                            Envoyez
+                          </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+  </section>
+ 
+
+  <section class="client_section layout_padding">
+     <div class="container " data-aos="fade-up">
+      <div class="heading_container heading_center">
+        <h2>
+        Directeur Général
+        </h2>
+        <hr>
+      </div>
+      <div id="carouselExample2Controls" class="carousel slide" data-ride="carousel">
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <div class="row">
+              <div class="col-lg-7 col-md-9 mx-auto">
+                <div class="client_container ">
+                  <div class="img-box">
+                    <img src="images/çç.jpg" alt="">
+                  </div>
+                  <div class="detail-box">
+                    <h5>
+                      Mr Bouka Richard
+                    </h5>
+                    <p>
+                      Propriétaire de la plate-forme
+                    </p>
+                    <span>
+                      <i class="fa fa-quote-left" aria-hidden="true"></i>
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+         
+  </section>
+
+  <!-- end client section -->
+
+  <!-- info section -->
+  <section class="info_section ">
+    <div class="container">
+      <div class="info_top">
+        <div class="row">
+          <div class="col-md-3 ">
+            <a class="navbar-brand" href="index.html">
+              GAPE
+            </a>
+          </div>
+        
+          <div class="col-md-4 ">
+            <div class="social_box">
+              <a href="">
+                <i class="fa fa-facebook" aria-hidden="true"></i>
+              </a>
+              <a href="">
+                <i class="fa fa-twitter" aria-hidden="true"></i>
+              </a>
+              <a href="">
+                <i class="fa fa-linkedin" aria-hidden="true"></i>
+              </a>
+              <a href="">
+                <i class="fa fa-instagram" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="info_bottom">
+        <div class="row">
+          <div class="col-lg-3 col-md-6">
+            <div class="info_detail">
+              <h5>
+                Cabinet
+              </h5>
+              <p>
+                Appui-Conseil spécialisé dans l’agrobusiness et l’environnement
+              </p>
+              
+              <span>
+                +242 05 536 91 88
+              </span>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6">
+            <div class="info_form">
+            
+              
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6">
+            <div class="info_detail">
+              <h5>
+                SERVICES
+              </h5>
+              <p>
+                Doté de compétences en ingénierie des filières agropastorales, agroalimentaires et d’agrobusiness, en formation, en microfinance inclusive et en gestion axée sur les résultats, il mobilise des agroéconomistes, nutritionnistes, agronomes, environnementalistes, géographes, ingénieurs en génie civil, statisticiens, économistes, sociologues, financiers et juristes. 
+              </p>
+            </div>
+          </div>
+          <!-- <div class="col-lg-2 col-md-6">
+            <div class="">
+              <h5>
+                Useful links
+              </h5>
+              <ul class="info_menu">
+                <li>
+                  <a href="index.html">
+                    Home
+                  </a>
+                </li>
+                <li>
+                  <a href="A propos.html">
+                    A propos
+                  </a>
+                </li>
+                <li>
+                  <a href="service.html">
+                    SERVICES
+                  </a>
+                </li>
+                <li>
+                  <a href="team.html">
+                    Team
+                  </a>
+                </li>
+                <li class="mb-0">
+                  <a href="contact.html">
+                    CONTACTEZ-NOUS
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div> -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- end info_section -->
+
+  <!-- footer section -->
+  <footer class="footer_section">
+    <div class="container">
+      <p>
+        &copy; <span id="displayYear"></span>
+        <a href="https://html.design/"></a>
+      </p>
+    </div>
+  </footer>
+  <!-- footer section -->
+
+  <!-- jQery -->
+  <script src="js/jquery-3.4.1.min.js"></script>
+  <!-- popper js -->
+  <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js" integrity="sha384-Q6E9RHvbIyZFJoft+2mJbHaEWldlvI9IOYy5n3zV9zzTtmI3UksdQRVvoxMfooAo" crossorigin="anonymous"></script>
+  <!-- bootstrap js -->
+  <script src="js/bootstrap.js"></script>
+  <!-- owl slider -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+  <!-- nice select -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-nice-select/1.1.0/js/jquery.nice-select.min.js" integrity="sha256-Zr3vByTlMGQhvMfgkQ5BtWRSKBGa2QlspKYJnkjZTmo=" crossorigin="anonymous"></script>
+  <!-- custom js -->
+  <script src="js/custom.js"></script>
+    <!-- AOS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script>
+      AOS.init({
+        duration: 1200,
+        once: true
+      });
+    </script>
+  <!-- Google Map -->
+  <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyCh39n5U-4IoWpsVGUHWdqB6puEkhRLdmI&callback=myMap"></script>
+  <!-- End Google Map -->
+</body>
+
+</html>
